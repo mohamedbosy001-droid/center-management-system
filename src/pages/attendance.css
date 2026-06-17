@@ -1,0 +1,154 @@
+@import "./student.css";
+
+.attendance-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.attendance-tab {
+  border: none;
+  padding: 14px 22px;
+  border-radius: 14px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  color: white;
+  background: linear-gradient(90deg, #2196f3, #4caf50);
+  opacity: 0.75;
+  transition: 0.3s;
+}
+
+.attendance-tab:hover {
+  opacity: 0.9;
+}
+
+.attendance-tab.active {
+  opacity: 1;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.status {
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.status.present {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status.absent {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.plain-status {
+  font-weight: bold;
+  color: #64748b;
+}
+
+.report-search {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+}
+
+.report-top {
+  margin: 15px 0;
+}
+
+.table-card {
+  overflow-x: auto;
+}
+
+.table-card table {
+  width: 100%;
+  font-size: 12px;
+  border-collapse: collapse;
+}
+
+.table-card th,
+.table-card td {
+  padding: 6px;
+  text-align: center;
+}
+
+.small-btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  background: #2563eb;
+}
+
+.delete-btn {
+  background: #dc2626 !important;
+}
+
+.whatsapp-btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+  background: #22c55e;
+}
+
+.details-box {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 15px;
+  border: 1px solid #e5e7eb;
+  background: #f8fafc;
+}
+
+.monthly-summary {
+  font-weight: 800;
+  margin: 12px 0;
+  color: #0f172a;
+}
+
+.percent-good,
+.percent-warning,
+.percent-bad {
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.percent-good {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.percent-warning {
+  background: #fef9c3;
+  color: #ca8a04;
+}
+
+.percent-bad {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+@media (max-width: 900px) {
+  .attendance-tabs {
+    gap: 10px;
+  }
+
+  .attendance-tab {
+    font-size: 13px;
+    padding: 12px 16px;
+  }
+}

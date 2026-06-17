@@ -1,0 +1,106 @@
+.groups-page {
+  padding: 40px;
+}
+
+.groups-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.groups-header h1 {
+  color: white;
+  font-size: 38px;
+}
+
+.groups-header button,
+.save-btn {
+  border: none;
+  background: linear-gradient(90deg, #00617a, #39c58d);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 14px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.group-card {
+  background: white;
+  border-radius: 24px;
+  padding: 30px;
+}
+
+.group-card h2 {
+  color: #17384a;
+  margin-bottom: 20px;
+}
+
+.group-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.group-form input,
+.group-form select {
+  padding: 16px;
+  border-radius: 14px;
+  border: 2px solid #d7eee7;
+  background: #f8fffc;
+  color: #17384a;
+  font-size: 18px;
+  font-weight: 700;
+  outline: none;
+}
+
+.group-form input:focus,
+.group-form select:focus {
+  border-color: #39c58d;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(57, 197, 141, 0.15);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  font-size: 17px;
+  font-weight: 900;
+  color: #17384a;
+}
+
+.field input,
+.field select {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .group-form {
+    grid-template-columns: 1fr;
+  }
+}
+td button {
+  margin: 8px;
+}
+.table-card td:last-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.table-card td:last-child button {
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 10px;
+  min-width: auto;
+  margin: 0;
+  white-space: nowrap;
+}

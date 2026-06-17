@@ -1,0 +1,149 @@
+.open-session-page .table-card {
+  width: 100%;
+  overflow: hidden;
+}
+
+.open-session-page .table-card table {
+  width: 100%;
+  table-layout: fixed;
+  font-size: 11px;
+  border-collapse: collapse;
+}
+
+.open-session-page .table-card th,
+.open-session-page .table-card td {
+  padding: 6px 4px;
+  text-align: center;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.open-session-page .table-card input {
+  width: 100%;
+  max-width: 100px;
+  height: 32px;
+  font-size: 11px;
+  padding: 4px;
+  box-sizing: border-box;
+}
+
+.open-session-page .table-card button {
+  font-size: 11px;
+  padding: 5px 8px;
+  min-width: auto;
+}
+
+.open-session-page .table-card .delete {
+  font-size: 11px;
+  padding: 5px 8px;
+}
+
+.open-session-page .table-card h2 {
+  font-size: 20px;
+}
+
+.open-session-page .content {
+  overflow-x: hidden;
+}
+
+.open-session-page .session-info-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.open-session-page .session-info-card h2 {
+  margin-bottom: 15px;
+  color: #3b2675;
+  font-size: 20px;
+}
+
+.open-session-page .session-stats {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.open-session-page .stat-box {
+  flex: 1;
+  min-width: 170px;
+  background: #f7f3ff;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+}
+
+.open-session-page .stat-box span {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.open-session-page .stat-box strong {
+  font-size: 30px;
+  color: #5b35c8;
+}
+
+.open-session-page .session-search-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 24px;
+  background: white;
+  box-sizing: border-box;
+}
+
+.open-session-page .session-search-card input {
+  flex: 1;
+  height: 46px;
+  border: 1px solid #d8e1ef;
+  border-radius: 14px;
+  padding: 0 16px;
+  font-size: 15px;
+  text-align: right;
+  outline: none;
+}
+
+.open-session-page .session-search-card button {
+  width: 160px;
+  height: 46px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0b63b6, #19d39b);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.open-session-page .session-message {
+  background: #e9fff6;
+  color: #087a4d;
+  border: 1px solid #b8f3dc;
+  padding: 12px 16px;
+  border-radius: 14px;
+  margin: 10px 0 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .open-session-page .session-search-card {
+    flex-direction: column;
+  }
+
+  .open-session-page .session-search-card button {
+    width: 100%;
+  }
+
+  .open-session-page .session-stats {
+    flex-direction: column;
+  }
+}
